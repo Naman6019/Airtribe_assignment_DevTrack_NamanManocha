@@ -66,8 +66,24 @@ We used `abc.ABC` and `@abstractmethod` for the `BaseEntity` class. This enforce
 
 *(Add your screenshots here for the final submission)*
 
-**Example Successful Request (201 Created)**
-`![Success Screenshot](path_to_success_image)`
+### Test 1
+
+**Example Successful Request (201 Created Reporter)**
+![Success Screenshot](test1/201_code_screenshot.png)
+
+**Example Successful Request (201 Created Issue)**
+![Success Issue Screenshot](test1/201_issuecreated_screenshot.png)
 
 **Example Failed Request (400 Bad Request)**
-`![Failure Screenshot](path_to_failure_image)`
+![Failure Screenshot](test1/400_failedrequest_screenshot.png)
+
+### Test 2
+
+**Example Successful Request (201 Created Reporter)**
+![Success Screenshot](test2/201_test2_screenshot.png)
+
+**Example Successful Request (201 Created Issue with priority and status)**
+![201 Created issue with priority and status](test2/201_test2_issue_screenshot.png)
+
+**Example Failed Request (400 Bad Request)**
+![Failure Screenshot](test2/400_test2_error_screenshot.png)
