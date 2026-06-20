@@ -64,7 +64,6 @@ We used `abc.ABC` and `@abstractmethod` for the `BaseEntity` class. This enforce
 
 ## Testing in Postman
 
-*(Add your screenshots here for the final submission)*
 
 ### Test 1
 
